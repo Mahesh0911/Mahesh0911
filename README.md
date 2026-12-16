@@ -12,7 +12,13 @@
 
 ###
 
-<p align="left">🔭 I’m currently studying computer engineering ...<br>🌱 I’m currently learning and exploring new things in coding ...<br>👯 I’m looking to collaborate on C++ and other languages ...<br>💬 Ask me about 🤔 ...</p>
+<p align="left">
+🔭 Currently working as a Java Backend Developer at TCS, building enterprise backend applications and asynchronous messaging solutions.<br>
+🌱 Exploring System Design, Data Structures & Algorithms, Microservices, and Generative AI (RAG, LLMs, and AI Agents).<br>
+👯 Open to collaborating on Java, Spring Boot, Backend Engineering, and AI-powered projects.<br>
+💬 Ask me about Java, Spring Boot, REST APIs, IBM MQ, SQL, and Retrieval-Augmented Generation (RAG).<br>
+⚡ Passionate about solving real-world engineering problems and building scalable, reliable applications.
+</p>
 
 ###
 <div align="center">
